@@ -1,0 +1,10 @@
+TITLE = "ПОДЗЕМЕЛЬЕ ГЕРОЯ, ROGUE REMAKE 2026, by Judsoncl&Renatann&Merrymaa Team"
+INPUT_NAME = "Введите имя вашего героя:"
+SUBTITLE = "Используйте ↑/↓ или W/S для выбора, Enter/Пробел — подтвердить"
+MENU_ITEMS = ["Новая игра", "Загрузить игру", "Рекордсмены", "Выход"]
+QUIT_MESSAGE = "Вы покинули подземелье. До новых встреч, герой!"
+DO_YOU_WANT_SAVE_GAME = "Желаете сохранить игру?"
+PRESS_ESC = "Нажмите ESC для возврата"
+GAME_OVER_MESSAGE = " ВЫ ПРОИГРАЛИ "
+PRESS_ANY_KEY = "Нажмите любую клавишу"
+GAME_WIN = "ПОЗДРАВЛЯЮ! ВЫ ВЫИГРАЛИ"
